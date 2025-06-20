@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/arnav/Programming/quant/Limit-Order-Book/build/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

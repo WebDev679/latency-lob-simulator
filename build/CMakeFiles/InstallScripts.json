@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/arnav/Programming/quant/Limit-Order-Book/build/cmake_install.cmake",
+		"/Users/arnav/Programming/quant/Limit-Order-Book/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/arnav/Programming/quant/Limit-Order-Book/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/arnav/Programming/quant/Limit-Order-Book/build/_deps/googletest-build/googletest/cmake_install.cmake",
+		"/Users/arnav/Programming/quant/Limit-Order-Book/build/test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

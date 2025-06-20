@@ -1,0 +1,20 @@
+# ninja log v7
+23	11302	1756147950844100875	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o	a835e8487d588c01
+20	11721	1756147950841354665	CMakeFiles/LimitOrderBook_lib.dir/Limit_Order_Book/Order.cpp.o	5f60aae186990efe
+20	11916	1756147950840854464	CMakeFiles/LimitOrderBook_lib.dir/Limit_Order_Book/Limit.cpp.o	380c79a0edb7c53d
+25	13329	1756147950846376176	CMakeFiles/LimitOrderBook.dir/main.cpp.o	8a92008486d304c8
+26	13958	1756147950847062541	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o	6834f79da86eafec
+21	17895	1756147950842546523	CMakeFiles/LimitOrderBook_lib.dir/Generate_Orders/GenerateOrders.cpp.o	77f4bba2102df74c
+21	18072	1756147950841932532	CMakeFiles/LimitOrderBook_lib.dir/Process_Orders/OrderPipeline.cpp.o	a7d1547ca9a17591
+19	19340	1756147950840318930	CMakeFiles/LimitOrderBook_lib.dir/Limit_Order_Book/Book.cpp.o	f27f36d6f46981a8
+11721	21302	1756147962542114394	test/CMakeFiles/ExampleOrdersTests.dir/ExampleOrdersTests.cpp.o	2725ca762dbdbd09
+19340	21637	1756147970161069079	libLimitOrderBook_lib.a	4ed36b25cfa17ef4
+22	23689	1756147950843230596	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o	af14d75f7212dd72
+21637	24786	1756147972458137538	LimitOrderBook	34c1f2f848ba7e6e
+11316	27064	1756147962136594526	test/CMakeFiles/ExampleOrdersTests.dir/LimitOrderBookTests.cpp.o	92d9f2cd04417bda
+18	32282	1756147950838983824	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o	28d9039decd49c73
+32283	32407	1756147983103425765	lib/libgtest.a	38aefa2c5f83310
+32408	32524	1756147983228673045	lib/libgtest_main.a	2fc6f460164925a8
+32407	32525	1756147983227443812	lib/libgmock.a	cfd1235c984bcb0d
+32525	32658	1756147983345694484	lib/libgmock_main.a	ed294e13748ec368
+32524	32724	1756147983344862746	test/ExampleOrdersTests	1735b092a511a8f7
